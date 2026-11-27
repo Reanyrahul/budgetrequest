@@ -1,0 +1,30 @@
+Starting CAP Project Generator...
+Using @sap/cds-dk [10.1.2] from C:\Users\91998\AppData\Roaming\npm\node_modules\@sap\cds-dk
+Using @sap/generator-cap-project [2.1.4] from [C:\Users\91998\AppData\Roaming\npm\node_modules\@sap\generator-cap-project]
+Using root path [c:\Users\91998\Desktop\projects]
+
+Creating project with destination, hana, mta, nodejs
+
+Adding facet: nodejs
+Adding facet: mta
+Adding facet: hana
+Adding facet: destination
+
+Successfully initialized CAP project
+Continue with: code budgetrequest 
+
+
+Installing dependencies...
+
+added 77 packages, and audited 192 packages in 1m
+
+39 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+Finished installing dependencies
+
+Done setting up project budgetrequest
+Project is ready to use
+
